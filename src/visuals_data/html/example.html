@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>visuals-data components</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="vd-nav">
+  <a href="#" class="active">Components</a>
+  <a href="summary_sheet.html">Summary sheet</a>
+  <a href="#">Figures</a>
+</nav>
+
+<header class="vd-header">
+  <h1>Component sheet</h1>
+  <div class="vd-meta">visuals-data v1.0.1<br>house style "ink and crimson"</div>
+</header>
+
+<div class="vd-section">Page header</div>
+<p>The block above. Heavy Barlow Condensed title on the left over a 3 px crimson rule, metadata small in dark grey on the right of the same line.</p>
+
+<div class="vd-section">Navigation</div>
+<p>The row of plain text links at the top. The active link is ink with a crimson underline. No pills, no buttons.</p>
+
+<div class="vd-section">Stat tiles</div>
+<div class="vd-tiles">
+  <div class="vd-tile"><span class="vd-tile-label">Genes tested</span><span class="vd-tile-value">18,422</span></div>
+  <div class="vd-tile vd-tile--key"><span class="vd-tile-label">Differentially expressed</span><span class="vd-tile-value">1,207</span></div>
+  <div class="vd-tile"><span class="vd-tile-label">Up</span><span class="vd-tile-value">684</span></div>
+  <div class="vd-tile"><span class="vd-tile-label">Down</span><span class="vd-tile-value">523</span></div>
+</div>
+
+<div class="vd-section"><span class="vd-panel">a</span> Section label with panel letter</div>
+<p>Small dark grey text over a 0.5 px light grey hairline. The panel letter sits in Barlow Condensed 600.</p>
+
+<div class="vd-section">Table</div>
+<table class="vd-table">
+  <thead><tr><th>Gene</th><th class="num">log2 fold change</th><th class="num">Adjusted p</th><th>Direction</th></tr></thead>
+  <tbody>
+    <tr><td>HSPA1A</td><td class="num vd-up">3.41</td><td class="num">2.1e-14</td><td class="vd-up">up</td></tr>
+    <tr><td>DNAJB1</td><td class="num vd-up">2.87</td><td class="num">6.3e-11</td><td class="vd-up">up</td></tr>
+    <tr><td>COL1A1</td><td class="num vd-down">-2.12</td><td class="num">4.0e-9</td><td class="vd-down">down</td></tr>
+    <tr><td>FN1</td><td class="num vd-down">-1.75</td><td class="num">1.2e-6</td><td class="vd-down">down</td></tr>
+    <tr><td>ACTB</td><td class="num vd-nonsig">0.04</td><td class="num">0.91</td><td class="vd-nonsig">ns</td></tr>
+  </tbody>
+</table>
+
+<div class="vd-section">Bars</div>
+<div class="vd-bars">
+  <div class="vd-bar vd-bar--key"><span class="vd-bar-label">Protein folding</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:92%"></div></div><span class="vd-bar-value">46</span></div>
+  <div class="vd-bar"><span class="vd-bar-label">Response to heat</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:64%"></div></div><span class="vd-bar-value">32</span></div>
+  <div class="vd-bar"><span class="vd-bar-label">ECM organisation</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:50%"></div></div><span class="vd-bar-value">25</span></div>
+  <div class="vd-bar"><span class="vd-bar-label">Cell adhesion</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:28%"></div></div><span class="vd-bar-value">14</span></div>
+</div>
+
+<div class="vd-section">Note</div>
+<div class="vd-note">Counts are genes with adjusted p below 0.05 and absolute log2 fold change above 1. Two outlier samples were removed before testing.</div>
+
+<div class="vd-section">Figure and caption</div>
+<figure class="vd-figure">
+  <img src="fig1.png" alt="two panel example figure" style="max-width: 720px">
+  <figcaption class="vd-caption"><b>Fig. 1 | Treatment shifts expression of stress response genes.</b> <b>a,</b> Volcano plot of 18,422 genes. Up in crimson, down in navy, non-significant in light grey. <b>b,</b> Gene counts per enriched pathway, the top pathway in crimson.</figcaption>
+</figure>
+
+<div class="vd-section">Hairline box</div>
+<div class="vd-box">A plain box with a 0.5 px light grey hairline, used where content needs a boundary. No fill, no shadow, no rounded corners.</div>
+
+</body>
+</html>

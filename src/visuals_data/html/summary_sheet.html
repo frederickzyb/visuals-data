@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summary sheet, heat shock vs control</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="vd-header">
+  <h1>Heat shock vs control</h1>
+  <div class="vd-meta">RNA-seq, HeLa, 42 °C for 1 h<br>n = 6 vs 6, 2026-11-26</div>
+</header>
+
+<div class="vd-tiles">
+  <div class="vd-tile"><span class="vd-tile-label">Genes tested</span><span class="vd-tile-value">18,422</span></div>
+  <div class="vd-tile vd-tile--key"><span class="vd-tile-label">Differentially expressed</span><span class="vd-tile-value">1,207</span></div>
+  <div class="vd-tile"><span class="vd-tile-label">Up</span><span class="vd-tile-value">684</span></div>
+  <div class="vd-tile"><span class="vd-tile-label">Down</span><span class="vd-tile-value">523</span></div>
+</div>
+
+<div class="vd-section">Overview</div>
+<figure class="vd-figure">
+  <img src="fig1.png" alt="volcano plot and pathway bar chart" style="max-width: 720px">
+  <figcaption class="vd-caption"><b>Fig. 1 | Heat shock induces chaperone genes and represses matrix genes.</b> <b>a,</b> Volcano plot of 18,422 genes. Up in crimson, down in navy, non-significant in light grey. Thresholds are adjusted p below 0.05 and absolute log2 fold change above 1. <b>b,</b> Genes per enriched pathway, the top pathway in crimson.</figcaption>
+</figure>
+
+<div class="vd-row">
+  <div>
+    <div class="vd-section">Top genes</div>
+    <table class="vd-table">
+      <thead><tr><th>Gene</th><th class="num">log2 FC</th><th class="num">Adj. p</th></tr></thead>
+      <tbody>
+        <tr><td>HSPA1A</td><td class="num vd-up">3.41</td><td class="num">2.1e-14</td></tr>
+        <tr><td>DNAJB1</td><td class="num vd-up">2.87</td><td class="num">6.3e-11</td></tr>
+        <tr><td>HSPH1</td><td class="num vd-up">2.35</td><td class="num">8.8e-10</td></tr>
+        <tr><td>COL1A1</td><td class="num vd-down">-2.12</td><td class="num">4.0e-9</td></tr>
+        <tr><td>FN1</td><td class="num vd-down">-1.75</td><td class="num">1.2e-6</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <div class="vd-section">Enriched pathways</div>
+    <div class="vd-bars">
+      <div class="vd-bar vd-bar--key"><span class="vd-bar-label">Protein folding</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:92%"></div></div><span class="vd-bar-value">46</span></div>
+      <div class="vd-bar"><span class="vd-bar-label">Response to heat</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:64%"></div></div><span class="vd-bar-value">32</span></div>
+      <div class="vd-bar"><span class="vd-bar-label">ECM organisation</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:50%"></div></div><span class="vd-bar-value">25</span></div>
+      <div class="vd-bar"><span class="vd-bar-label">Cell adhesion</span><div class="vd-bar-track"><div class="vd-bar-fill" style="width:28%"></div></div><span class="vd-bar-value">14</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="vd-note">Two samples with low mapping rate were removed before testing. Pathway enrichment uses GO biological process terms with a hypergeometric test.</div>
+
+</body>
+</html>
